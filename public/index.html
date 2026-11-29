@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusMart – The student marketplace for your campus</title>
+<meta name="description" content="Buy and sell used books, calculators, lab equipment, cycles and hostel essentials with students on your campus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <nav class="wrap" aria-label="Main">
+  <a class="logo" href="#top">Campus<span>Mart</span></a>
+  <div class="links">
+   <a href="#features">Features</a><a href="#categories">Categories</a><a href="#how">How it works</a><a href="#market">Listings</a><a href="#faq">FAQ</a>
+  </div>
+  <div id="auth"></div>
+ </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap hg">
+  <div>
+   <span class="badge">🎓 Made for students, by students</span>
+   <h1>Buy and sell on campus, <em>smarter and safer.</em></h1>
+   <p class="lead">Books, calculators, lab gear, cycles and hostel essentials from students you can actually meet. Free to list, no delivery, no middlemen.</p>
+   <form class="search" role="search" id="hs">
+    <input id="hq" type="search" placeholder="Search “calculator”, “lab coat”, “cycle”…" aria-label="Search items">
+    <button type="submit">Search</button>
+   </form>
+   <div class="cta">
+    <a class="btn lime" href="#market">Start buying</a>
+    <button class="btn ghost" id="sellTop" type="button">Sell an item</button>
+   </div>
+   <p class="trust">✓ Free to list &nbsp; ✓ Students only &nbsp; ✓ Meet on campus</p>
+  </div>
+  <div class="stack" aria-hidden="true">
+   <div class="fc f1"><span class="em">🧮</span><div><b>Casio fx-991EX</b><small>Like new · Block A</small></div><span class="pr">₹600</span></div>
+   <div class="fc f2"><span class="em">🚲</span><div><b>Hero cycle</b><small>1 year old · Hostel gate</small></div><span class="pr">₹2,800</span></div>
+   <div class="fc f3"><span class="em">🥼</span><div><b>Lab coat + goggles</b><small>Size M · Chemistry</small></div><span class="pr">₹250</span></div>
+   <div class="chip c1">✅ Verified student</div><div class="chip c2">💬 Chat in seconds</div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap bg">
+  <div><b>₹0</b><span>to list an item</span></div>
+  <div><b>60 sec</b><span>to post a listing</span></div>
+  <div><b>0</b><span>delivery fees</span></div>
+  <div><b>100%</b><span>on-campus meetups</span></div>
+ </div>
+</section>
+
+<section id="features">
+ <div class="wrap">
+  <p class="eyebrow">Why CampusMart</p>
+  <h2>Everything you need to trade on campus</h2>
+  <div class="fg">
+   <div class="ft"><span>🎓</span><h3>Student community</h3><p>Sign up with your email and trade with people from your own college.</p></div>
+   <div class="ft"><span>📸</span><h3>Photo listings</h3><p>Add a clear photo, price and condition so buyers know what they get.</p></div>
+   <div class="ft"><span>🔎</span><h3>Smart search</h3><p>Search by name, filter by category and price, sort by newest or cheapest.</p></div>
+   <div class="ft"><span>🤝</span><h3>Buy and sell</h3><p>Send a buy request in one tap or list your own items in a minute.</p></div>
+   <div class="ft"><span>💬</span><h3>Contact seller</h3><p>Call, WhatsApp or email the seller straight from the listing.</p></div>
+   <div class="ft"><span>📱</span><h3>Mobile first</h3><p>Fast on any phone, so you can post from the hostel or the canteen.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="categories" class="soft">
+ <div class="wrap">
+  <p class="eyebrow">Browse</p>
+  <h2>Shop by category</h2>
+  <div class="cats" id="cats"></div>
+ </div>
+</section>
+
+<section class="steps" id="how">
+ <div class="wrap">
+  <p class="eyebrow lime">Simple</p>
+  <h2>How it works</h2>
+  <div class="sg">
+   <div class="step"><span>1</span><h3>Create your account</h3><p>Register free with your name and email.</p></div>
+   <div class="step"><span>2</span><h3>List or browse</h3><p>Post an item with a photo, or search for what you need.</p></div>
+   <div class="step"><span>3</span><h3>Contact and meet</h3><p>Message the seller, meet on campus and pay when you get the item.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="market">
+ <div class="wrap">
+  <div class="mh"><div><p class="eyebrow">Marketplace</p><h2>Latest listings</h2></div><button class="btn main" id="sellBtn" type="button">+ Sell an item</button></div>
+  <div class="filters">
+   <input id="q" type="search" placeholder="Search listings" aria-label="Search listings">
+   <select id="cat" aria-label="Category"></select>
+   <select id="sort" aria-label="Sort"><option value="new">Newest first</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select>
+   <input id="max" type="number" min="0" placeholder="Max price ₹" aria-label="Max price">
+   <label class="chk"><input type="checkbox" id="hide"> Hide sold</label>
+  </div>
+  <p id="count" class="count"></p>
+  <div id="banner"></div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section class="soft">
+ <div class="wrap">
+  <p class="eyebrow">Stay safe</p>
+  <h2>Smart tips for every deal</h2>
+  <div class="fg">
+   <div class="ft"><span>📍</span><h3>Meet in public</h3><p>Library, canteen or hostel gate. Never in a private room.</p></div>
+   <div class="ft"><span>🔍</span><h3>Check before paying</h3><p>Test the calculator, open the book, then pay.</p></div>
+   <div class="ft"><span>💵</span><h3>Pay on handover</h3><p>Avoid paying in advance to someone you have not met.</p></div>
+   <div class="ft"><span>🚩</span><h3>Report problems</h3><p>Tell your campus admin if a listing looks suspicious.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap narrow">
+  <p class="eyebrow">FAQ</p>
+  <h2>Questions students ask</h2>
+  <details><summary>Is CampusMart free?</summary><p>Yes. Listing and buying are free. There are no fees or commissions.</p></details>
+  <details><summary>How do I pay?</summary><p>Pay the seller directly when you meet and receive the item.</p></details>
+  <details><summary>Can I sell without a photo?</summary><p>Yes, but listings with a clear photo get far more interest.</p></details>
+  <details><summary>How do I mark an item as sold?</summary><p>Login, open “My listings” and tap “Mark sold” on the item.</p></details>
+ </div>
+</section>
+
+<section class="final">
+ <div class="wrap">
+  <h2>Got something you no longer need?</h2>
+  <p>Someone in the next block is probably looking for it.</p>
+  <button class="btn lime" id="sellEnd" type="button" onclick="sellBox()">List your first item</button>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap fgrid">
+  <div><a class="logo" href="#top">Campus<span>Mart</span></a><p>A marketplace by students, for students.</p></div>
+  <div><b>Explore</b><a href="#features">Features</a><a href="#categories">Categories</a><a href="#market">Listings</a></div>
+  <div><b>Help</b><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
+  <p class="copy">© 2026 CampusMart. Meet in public places and stay safe.</p>
+ </div>
+</footer>
+<div id="modal" class="modal"></div>
+<script src="app.js"></script>
+</body>
+</html>

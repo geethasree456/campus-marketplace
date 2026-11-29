@@ -1,0 +1,7 @@
+[
+ {"id":"s1","sellerName":"Rohan P.","contact":"rohan@campus.edu","title":"Chemistry lab coat + safety goggles","category":"Lab equipment","condition":"Fair","price":250,"description":"Size M. Washed.","image":"","sold":false,"createdAt":"2026-11-20T10:00:00Z"},
+ {"id":"s2","sellerName":"Anita K.","contact":"9876543210","title":"Casio fx-991EX Scientific Calculator","category":"Electronics","condition":"Like new","price":600,"description":"Used for one semester. Works perfectly.","image":"","sold":false,"createdAt":"2026-11-21T10:00:00Z"},
+ {"id":"s3","sellerName":"Vikram S.","contact":"9123456780","title":"Hero cycle, 1 year old","category":"Cycles","condition":"Good","price":2800,"description":"Well maintained. New tyres. Pickup at hostel gate.","image":"","sold":false,"createdAt":"2026-11-22T10:00:00Z"},
+ {"id":"s4","sellerName":"Meera D.","contact":"meera@campus.edu","title":"Engineering Mathematics, 2nd year","category":"Books","condition":"Good","price":250,"description":"Clean copy, no torn pages.","image":"","sold":false,"createdAt":"2026-11-23T10:00:00Z"},
+ {"id":"s5","sellerName":"Arjun T.","contact":"9988776655","title":"Study lamp with extension board","category":"Hostel","condition":"Good","price":300,"description":"LED lamp, 3 brightness levels.","image":"","sold":false,"createdAt":"2026-11-24T10:00:00Z"}
+]

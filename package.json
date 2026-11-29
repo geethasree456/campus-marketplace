@@ -1,0 +1,8 @@
+{
+  "name": "campus-marketplace",
+  "version": "1.0.0",
+  "description": "Student marketplace to buy and sell used books, calculators, lab gear and more",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
